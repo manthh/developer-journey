@@ -1,0 +1,17 @@
+# My Developer Journey
+
+Hello! My name is Manthan.
+
+I am a Bsc IT Student Learing software development.
+
+## What I am Learninig
+
+-Git and GitHub
+-Programming
+-Cloud computing
+-linux
+-databases
+
+## My Goal
+
+To become a skilled software developer by learning, practising and building real-world projects.
