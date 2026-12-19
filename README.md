@@ -4,13 +4,13 @@ Hello! My name is Manthan.
 
 I am a Bsc IT Student Learing software development.
 
-## What I am Learninig
+## What I am learning
 
--Git and GitHub
--Programming
--Cloud computing
--linux
--databases
+- Git and GitHub
+- Programming
+- Cloud Computing
+- Linux
+- Databases
 
 ## My Goal
 
