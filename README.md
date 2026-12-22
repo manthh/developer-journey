@@ -15,3 +15,10 @@ I am a Bsc IT Student Learing software development.
 ## My Goal
 
 To become a skilled software developer by learning, practising and building real-world projects.
+
+## What I'm Learning
+
+- Git and GitHub
+- Branching and merging
+- Pull Requests
+- Software Development fundamentals
