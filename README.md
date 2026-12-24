@@ -18,7 +18,8 @@ To become a skilled software developer by learning, practising and building real
 
 ## What I'm Learning
 
-- Git, GitHub, and cloud basics
+
+- Git, GitHub, cloud basics, and teamwork
 - Branching and merging
 - Pull Requests
 - Software Development fundamentals
